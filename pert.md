@@ -17,7 +17,7 @@ ans: NO
 7)https://www.designboom.com/tag/drawing-machines/
 
 8)https://www-theverge-com.cdn.ampproject.org/v/s/www.theverge.com/platform/amp/circuitbreaker/2017/2/3/14495836/drawing-robot-line-us-kickstarteramp_js_v=a2&amp_gsa=1&usqp=mq331AQCKAE%3D#aoh=15797869462802&referrer=https%3A%2F%2Fwww.google.com&amp_tf=From%20%251%24s&ampshare=https%3A%2F%2Fwww.theverge.com%2Fcircuitbreaker%2F2017%2F2%2F3%2F14495836%2Fdrawing-robot-line-us-kickstarter 9)https://store.arduino.cc/usa/arduino-engineering-kit 
-
+# # 
 10)https://www.engineersgarage.com/contributions/arduino-based-maze-solving-robot/ 
 
 11)https://drawingbot.azurewebsites.net/ 
@@ -51,7 +51,7 @@ ans: NO
 
 
 
-  DIRECT SOLUTIONS FOR OUR NEED STATEMENT:
+  # DIRECT SOLUTIONS FOR OUR NEED STATEMENT:
 
   1.  https://youtu.be/Rij5EOMB3z4
   2.  https://youtu.be/qanuOqAqHyo
@@ -63,5 +63,21 @@ ans: NO
   8.  https://circuitdigest.com/arduino-robotics-projects
   9.  https://www.instructables.com/id/Arduino-Drawing-Robot/
   10. https://drawingbot.azurewebsites.net/
+
+|Components|Explanation|
+|----------|-----------|
+|Ayrdino UNO|1.Aurdino is an open source electronic platform based an easy to use hardware and software   2.Aurdino boards are able to read inputs- light on a sensor, a finger on a Button active a motor     3.For controlling Servo Motor use|
+|Geared 5 v stepper|Stepper motor is used in devices for positioning and speed control|
+|ULN23803 Darlington Driver|ULN2803 I C consists of light npn and their lighten their which provide the proper current amplification required by the roads |
+|Half size breadboard|These are great units| for making temporary circuits and prototyping and they require absolutel no soldering and they can house both  simple circuit as well as very complex circuit |
+|Micro screw||main feature of screw Motors is the ability to precisely control the position of their shaft |
+|Pin headers connecters|this came in male and female versions and are used to  connect aurdino boards and shield together user can easily connect jumper circuits to breadboards|
+|Caster 5/8" Bearings|caster wheel bearings are to help the wheel spin freely with the lowest friction possible|
+|Pan head screws|this will hold machine components together the last bearing surface of these is useful in securing heavy metal parts|
+|Flat heads crews|these are used to lighten or loosen screws that have a straight linear notch in their heads|
+|Nuts|There are almost always used in conjunction with the mating bolt to fasten mating bolts parts together|
+|Thread forming screws|These are screws that can either drill directly in or can we use a pilot hole to attach material to such as plastic and metal|
+
+
 
 
