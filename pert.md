@@ -38,10 +38,10 @@ ans: NO
 
 
 
-PARTS                  WORKING                                                                                 LINKS
-
-MECHANICS KIT          IT CONTAINS MECHANICAL COMPONENTS WHICH IS USED TO 
-                        BUILD THE MACHINE                            https://www.indiamart.com/proddetail/mechanical-tool-kit-9189174048.html                                          
+|PARTS    |              WORKING                          |                                                       LINKS|
+|---------|-----------------------------------------------|------------------------------------------------------------|
+|MECHANICS KIT |         IT CONTAINS MECHANICAL COMPONENTS WHICH IS USED TO 
+                        BUILD THE MACHINE |                                 https://www.indiamart.com/proddetail/mechanical-tool-kit-9189174048.html |                                         
                       
 NUT AND BOLTS          THEY ARE USED FOR COMPONENT ASSEMBLY AND PRODUCT EFFICIENCY  
                                                 https://www.indiamart.com/proddetail/bolt-nut-washer-4929629973.html   
