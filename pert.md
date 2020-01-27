@@ -1,4 +1,6 @@
-Have you gone through any DIY projects?
+# Solutions with images and their brief descriptions
+
+# Have you gone through any DIY projects?
 ans: NO
 # LINKS FROM WHERE WE HAVE COLLECTED THE INFORMATION
 
