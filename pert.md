@@ -1,4 +1,6 @@
 # Solutions with images and their brief descriptions
+## Drawing bot
+![](https://www.researchgate.net/profile/Joseph_Flynn3/publication/305647139/figure/fig1/AS:390298015420416@1470065706279/Schematic-of-the-axis-configuration-found-on-the-XYZ-1020-VMC-machine-tool-used-for-the.png)
 
 # Have you gone through any DIY projects?
 ans: NO
