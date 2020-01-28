@@ -27,6 +27,16 @@ ULN2803 I C consists of light npn and their lighten their which provide the prop
 
 This is a cute half size breadboard, good for small projects.
 
+## Pin headers connecters
+![](https://images-na.ssl-images-amazon.com/images/I/31nHr4SKgxL._SX342_.jpg)
+
+This came in male and female versions and are used to connect aurdino boards and shield together user can easily connect jumper circuits to breadboards
+
+## PEN HOLDER
+![](https://storage.googleapis.com/3d_model_images/775/7751611/baxter-robot-elastic-pen-holder-Txfmjqhw_200.jpg)
+
+Which is use to hold the pen
+
 ## Micro screw
 ![](https://5.imimg.com/data5/GB/WE/MY-1391727/micro-screw-250x250.jpg)
 
@@ -34,11 +44,6 @@ This is a cute half size breadboard, good for small projects.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUKboNxRjRa1Lny1jdTNQonL5YPJG86F9PyBLbEPIX0s1AJ928A&s)
 
 Caster wheel bearings are to help the wheel spin freely with the lowest friction possible
-
-## Pin headers connecters
-![](https://images-na.ssl-images-amazon.com/images/I/31nHr4SKgxL._SX342_.jpg)
-
-This came in male and female versions and are used to connect aurdino boards and shield together user can easily connect jumper circuits to breadboards
 
 ## Pan head screws
 ![](https://4.imimg.com/data4/GP/PR/MY-8551167/pan-head-screw-500x500.jpg)
@@ -51,10 +56,6 @@ This will hold machine components together the last bearing surface of these is 
 
 IT IS A TECHNOLOGY THAT ALLOWS TO CONNECT AN ELECTRONIC DEVICE FOR A COMPUTER
 
-## PEN HOLDER
-![](https://storage.googleapis.com/3d_model_images/775/7751611/baxter-robot-elastic-pen-holder-Txfmjqhw_200.jpg)
-
-Which is use to hold the pen
 
 # Have you gone through any DIY projects?
 ans: NO
