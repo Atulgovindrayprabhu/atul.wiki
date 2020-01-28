@@ -129,13 +129,25 @@ ans: NO
 |ULN23803 Darlington Driver|ULN2803 I C consists of light npn and their lighten their which provide the proper current amplification required by the roads |
 |Half size breadboard|These are great units| for making temporary circuits and prototyping and they require absolutel no soldering and they can house both  simple circuit as well as very complex circuit |
 |Micro screw||main feature of screw Motors is the ability to precisely control the position of their shaft |
-|Pin headers connecters|this came in male and female versions and are used to  connect aurdino boards and shield together user can easily connect jumper circuits to breadboards|
+|Pin headers connectors|this came in male and female versions and are used to  connect aurdino boards and shield together user can easily connect jumper circuits to breadboards|
 |Caster 5/8" Bearings|caster wheel bearings are to help the wheel spin freely with the lowest friction possible|
 |Pan head screws|this will hold machine components together the last bearing surface of these is useful in securing heavy metal parts|
 |Flat heads crews|these are used to lighten or loosen screws that have a straight linear notch in their heads|
 |Nuts|There are almost always used in conjunction with the mating bolt to fasten mating bolts parts together|
 |Thread forming screws|These are screws that can either drill directly in or can we use a pilot hole to attach material to such as plastic and metal|
 
+
+# Cost estimation
+|SL.No|Compoments|Cost|
+|-----|----------|----|
+|1|Geared 5 v stepper|2*955|
+|2|Ardino uno|420|
+|3|ULN23803 Darlington Driver|206|
+|4|Half size breadboard|50|
+|5|Pin headers connectors|2*60|
+|6|USB cable|100|
+|7|Nut and bolts,Micro screw,Caster 5/8" Bearings,Flat heads crews,Thread forming screws,plane,Marker,pen,Pen holder|400|
+|Total|---                           |Rs 3500|
 
 
 
