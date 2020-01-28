@@ -48,7 +48,12 @@ Caster wheel bearings are to help the wheel spin freely with the lowest friction
 ## Pan head screws
 ![](https://4.imimg.com/data4/GP/PR/MY-8551167/pan-head-screw-500x500.jpg)
 
-This will hold machine components together the last bearing surface of these is useful in securing heavy metal parts
+This will hold machine components together the last bearing surface of these is useful in securing heavy metal plate
+
+# Thread forming screws
+![](https://5.imimg.com/data5/YW/VH/MY-9439400/thread-forming-screws-500x500.jpg)
+
+These are screws that can either drill directly in or can we use a pilot hole to attach material to such as plastic and metal
 
 ## USB cable
 ![](https://www.tdgulf.com/wp-content/uploads/2015/12/sku_164992_1.jpg)
