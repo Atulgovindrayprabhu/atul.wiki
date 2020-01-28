@@ -58,8 +58,7 @@ These are screws that can either drill directly in or can we use a pilot hole to
 ## USB cable
 ![](https://www.tdgulf.com/wp-content/uploads/2015/12/sku_164992_1.jpg)
 
-
-IT IS A TECHNOLOGY THAT ALLOWS TO CONNECT AN ELECTRONIC DEVICE FOR A COMPUTER
+It is a technology that allows to connect an electronic device to a computer
 
 
 # Have you gone through any DIY projects?
