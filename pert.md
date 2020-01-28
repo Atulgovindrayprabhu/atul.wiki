@@ -102,7 +102,6 @@ ans: NO
 |MECHANICS KIT |IT CONTAINS MECHANICAL COMPONENTS WHICH IS USED TO BUILD THE MACHINE |                            https://www.indiamart.com/proddetail/mechanical-tool-kit-9189174048.html |                                         
 |NUT AND BOLTS|THEY ARE USED FOR COMPONENT ASSEMBLY AND PRODUCT EFFICIENCY|https://www.indiamart.com/proddetail/bolt-nut-washer-4929629973.html | 
 |PEN HOLDER|USED TO HOLD THE PEN|https://www.thingiverse.com/thing:409421/files|
-|2X CASTER WHEELS|THESE ENABLE RELATIVELY EASY ROLLING MOVEMENT OF THE MACHINE|https://i.ebayimg.com/images/g/4jAAAOSwkbxdqaaH/s-l1600.jpg|
 |ARDUINO UNO |CAPABLE OF ACTING AS MINI COMPUTER JUST LIKE OTHER MICRO CONTROLLERS BY TAKING INPUTS AND CONTROLLING THE OUTPUTS FOR A VARIETY OF ELECTRONIC DEVICES|https://images-na.ssl-images-amazon.com/images/I/616IgMO1%2BCL._SL1000_.jpg|                            
 |PCB OR BREAD BOARD|IT ALLOWS SIGNALS AND POWER TO BE ROUTED BETWEEN PHYSICAL DEVICES|https://protosupplies.com/wp-content/uploads/2017/12/PCB-11-8x12-cm-Universal-PCB-Board-View.jpg|
 |POWER SUPPLY|THAT IS A BATTERY WHICH SUPPLIES DC POWER|https://www.scientechworld.com/eshop-images/300v-1a-dc-power-supply-scientech-4182.jpg|
