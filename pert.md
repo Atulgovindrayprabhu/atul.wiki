@@ -1,65 +1,11 @@
 # Solutions with images and their brief descriptions
 ## Drawing bot
 ![](https://www.researchgate.net/profile/Joseph_Flynn3/publication/305647139/figure/fig1/AS:390298015420416@1470065706279/Schematic-of-the-axis-configuration-found-on-the-XYZ-1020-VMC-machine-tool-used-for-the.png)
-
-
+![](https://i.pinimg.com/474x/29/bc/38/29bc38a334a323a5bcb0bc2ba26c6c42.jpg)
+![](https://i.pinimg.com/originals/44/d4/a5/44d4a5b5182f055361bd6da8b88efd0d.png)
+![](https://www.wittenstein-us.com/fileadmin/Meta-Visuals/Microsites/delta-roboter/Delta-Roboter-Trockenbereich-oben.png)
+![](https://image.made-in-china.com/2f0j00lgHRfhBIbZom/Gantry-Robot-Cross-CNC-Linear-Module-Guide-Rail-Slide-Table-Motion-Actuator-Xy-Stage-Motorized-Robotic-Arm-Kit.jpg)
 Drawing bot is an AI artist.This bot was trained on datasets of paired images and captions, allowing it to understand how to match up words to images.
-
-## Ardino uno
-![](https://5.imimg.com/data5/QZ/JN/SB/SELLER-3595257/arduino-uno-r3-500x500.jpg)
-
-1.Aurdino is an open source electronic platform based an easy to use hardware and software.
-2.Aurdino boards are able to read inputs- light on a sensor, a finger on a Button active a motor
-3.For controlling Servo Motor use
-
-## Geared 5 v stepper
-![](https://cdn-shop.adafruit.com/1200x900/858-04.jpg)
-
-Stepper motor is used in devices for positioning and speed control
-
-## ULN23803 Darlington Driver
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Dj-4mpgB771NFVynfqMtTf-DI2DbLO43SQeLURxzvO6U64-TBA&s)
-
-ULN2803 I C consists of light npn and their lighten their which provide the proper current amplification required by the roads
-
-## Half size breadboard	
-![](https://cdn-shop.adafruit.com//970x728/64-00.jpg)
-
-This is a cute half size breadboard, good for small projects.
-
-## Pin headers connecters
-![](https://images-na.ssl-images-amazon.com/images/I/31nHr4SKgxL._SX342_.jpg)
-
-This came in male and female versions and are used to connect aurdino boards and shield together user can easily connect jumper circuits to breadboards
-
-## PEN HOLDER
-![](https://storage.googleapis.com/3d_model_images/775/7751611/baxter-robot-elastic-pen-holder-Txfmjqhw_200.jpg)
-
-Which is use to hold the pen
-
-## Micro screw
-![](https://5.imimg.com/data5/GB/WE/MY-1391727/micro-screw-250x250.jpg)
-
-## Caster 5/8" Bearings
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUKboNxRjRa1Lny1jdTNQonL5YPJG86F9PyBLbEPIX0s1AJ928A&s)
-
-Caster wheel bearings are to help the wheel spin freely with the lowest friction possible
-
-## Pan head screws
-![](https://4.imimg.com/data4/GP/PR/MY-8551167/pan-head-screw-500x500.jpg)
-
-This will hold machine components together the last bearing surface of these is useful in securing heavy metal plate
-
-# Thread forming screws
-![](https://5.imimg.com/data5/YW/VH/MY-9439400/thread-forming-screws-500x500.jpg)
-
-These are screws that can either drill directly in or can we use a pilot hole to attach material to such as plastic and metal
-
-## USB cable
-![](https://www.tdgulf.com/wp-content/uploads/2015/12/sku_164992_1.jpg)
-
-It is a technology that allows to connect an electronic device to a computer
-
 
 # Have you gone through any DIY projects?
 ans: NO
