@@ -1,11 +1,16 @@
 # Solutions with images and their brief descriptions
-## Drawing bot
+## Different Drawing bots
+Drawing bot is an AI artist.This bot was trained on datasets of paired images and captions, allowing it to understand how to match up words to images.
 ![](https://www.researchgate.net/profile/Joseph_Flynn3/publication/305647139/figure/fig1/AS:390298015420416@1470065706279/Schematic-of-the-axis-configuration-found-on-the-XYZ-1020-VMC-machine-tool-used-for-the.png)
-![](https://i.pinimg.com/474x/29/bc/38/29bc38a334a323a5bcb0bc2ba26c6c42.jpg)
+![](https://i1.wp.com/makezine.com/wp-content/uploads/2016/03/AxiDraw.jpg?fit=920%2C690&ssl=1)
 ![](https://i.pinimg.com/originals/44/d4/a5/44d4a5b5182f055361bd6da8b88efd0d.png)
 ![](https://www.wittenstein-us.com/fileadmin/Meta-Visuals/Microsites/delta-roboter/Delta-Roboter-Trockenbereich-oben.png)
 ![](https://image.made-in-china.com/2f0j00lgHRfhBIbZom/Gantry-Robot-Cross-CNC-Linear-Module-Guide-Rail-Slide-Table-Motion-Actuator-Xy-Stage-Motorized-Robotic-Arm-Kit.jpg)
-Drawing bot is an AI artist.This bot was trained on datasets of paired images and captions, allowing it to understand how to match up words to images.
+![](https://cdn.instructables.com/ORIG/F4F/9GYW/IUSLLEO0/F4F9GYWIUSLLEO0.jpg)
+CNC Drum Plotter: a.articles { font-size: 110.0%; font-weight: bold; font-style: italic; text-decoration: none; background-color: red; } a.articles:hover { background-color: black; } This instructable describes an A4/A3 plotter made from a section of plastic ...
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRTnP0UOghfvqQgkQ2tiZBJVUanc8q1ek4rIeqsSYLfeCKNRGnw)
+![](https://cdn.instructables.com/FUU/HZRM/I12KI51W/FUUHZRMI12KI51W.LARGE.jpg)
+![](https://stempedia-e872.kxcdn.com/wp-content/uploads/2017/10/evive_Robotic_Arm_1200x900.jpg)
 
 # Have you gone through any DIY projects?
 ans: NO
